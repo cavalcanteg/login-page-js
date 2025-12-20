@@ -18,5 +18,3 @@ CSS3
 
 JavaScript
 
-🌍 Projeto online
-https://github.com/cavalcanteg/login-page-js
